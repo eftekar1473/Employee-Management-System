@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Employee Registration Form</h1>
+        <form id="employeeForm" action="crud.php" method="POST">
+          
+            <div class="input-group">
+                <label>Employee Name</label>
+                <input type="text" id="emp_name" name="emp_name" placeholder="Enter Employee Name">
+                <small id="nameError"></small>
+            </div>
+
+            <div class="input-group">
+
+                <label>Employee ID</label>
+
+                <input type="text" id="emp_id" name="emp_id" placeholder="EMP-1023">
+
+                <small id="idError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Department</label>
+
+                <select id="department" name="department">
+
+                    <option value="">
+                        Select Department
+                    </option>
+
+                    <option value="HR">
+                        HR
+                    </option>
+
+                    <option value="IT">
+                        IT
+                    </option>
+
+                    <option value="Finance">
+                        Finance
+                    </option>
+
+                    <option value="Marketing">
+                        Marketing
+                    </option>
+
+                </select>
+
+                <small id="departmentError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Salary</label>
+
+                <input type="number" id="salary" name="salary" placeholder="Salary">
+
+                <small id="salaryError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Join Date</label>
+
+                <input type="`1" id="join_date" name="join_date">
+
+                <small id="dateError"></small>
+
+            </div>
+
+            <div class="input-group">
+
+                <label>Phone Number</label>
+
+                <input type="text" id="phone" name="phone" placeholder="01XXXXXXXXX">
+
+                <small id="phoneError"></small>
+
+            </div>
+
+            <button type="submit" name="submit">
+
+                Register Employee
+
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
